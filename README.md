@@ -15,8 +15,6 @@ A full-stack restaurant discovery and table reservation web application built wi
 - **Dedicated Client & Server Architecture** — Modular frontend (`client`) and backend (`server`) with TypeScript, seed data script (`seed.ts`), controllers, middlewares, models, and routes.
 - **SPA Routing on Vercel** — Configured with `vercel.json` rewrites for seamless client-side navigation.
 
----
-
 ## 🛠️ Tech Stack
 
 **Frontend (`client/`)**
@@ -34,31 +32,6 @@ A full-stack restaurant discovery and table reservation web application built wi
 
 ---
 
-## 📁 Project Structure
-
-QuickDine/
-├── client/                  # React + TypeScript + Vite frontend
-│   ├── public/
-│   ├── src/
-│   ├── .env
-│   ├── index.html
-│   ├── package.json
-│   ├── tsconfig.json
-│   ├── vercel.json          # SPA rewrite rules
-│   └── vite.config.ts
-│
-└── server/                  # Node.js + Express + TypeScript backend
-    ├── config/
-    ├── controllers/
-    ├── middlewares/
-    ├── models/
-    ├── routes/
-    ├── .env
-    ├── package.json
-    ├── seed.ts              # Database seed script
-    ├── server.ts            # Server entry point
-    ├── tsconfig.json
-    └── vercel.json
 
 🚀 Getting Started (Local Setup)
 
