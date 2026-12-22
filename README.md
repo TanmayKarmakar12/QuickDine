@@ -18,17 +18,17 @@ A full-stack restaurant discovery and table reservation web application built wi
 ## 🛠️ Tech Stack
 
 **Frontend (`client/`)**
-- **React** + **TypeScript**[cite: 3]
-- **Vite** (build tool & dev server)[cite: 3]
-- **ESLint** (code linting)[cite: 3]
+- **React** + **TypeScript**
+- **Vite** (build tool & dev server)
+- **ESLint** (code linting)
 
 **Backend (`server/`)**
-- **Node.js** + **Express.js** (TypeScript)[cite: 3]
-- **MongoDB** (with structured `models/`, `controllers/`, `routes/`, and `middlewares/`)[cite: 3]
+- **Node.js** + **Express.js** (TypeScript)
+- **MongoDB** (with structured `models/`, `controllers/`, `routes/`, and `middlewares/`)
 - **Cloudinary** (image/media storage)
 
 **Deployment**
-- **Vercel** (client & server configuration via `vercel.json`)[cite: 3]
+- **Vercel** (client & server configuration via `vercel.json`)
 
 ---
 
